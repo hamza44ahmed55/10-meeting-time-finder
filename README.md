@@ -14,7 +14,7 @@ not exist at all. That is what a freelancer juggling Cairo, Gulf and Western
 clients needs, and what a support rota covering several countries needs, so that
 nobody has to be the person who converts times by hand at 11pm.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/10-meeting-time-finder/
 
 ## What it answers
 
