@@ -1,0 +1,356 @@
+{
+ "transitions": [
+  {
+   "zone": "Africa/Cairo",
+   "day": "2026-04-23",
+   "hours": 24.0,
+   "transition": null
+  },
+  {
+   "zone": "Africa/Cairo",
+   "day": "2026-04-24",
+   "hours": 23.0,
+   "transition": {
+    "forward": true,
+    "minutes": 60,
+    "before": "23:59",
+    "after": "01:00"
+   }
+  },
+  {
+   "zone": "Africa/Cairo",
+   "day": "2026-10-29",
+   "hours": 25.0,
+   "transition": {
+    "forward": false,
+    "minutes": 60,
+    "before": "23:59",
+    "after": "23:00"
+   }
+  },
+  {
+   "zone": "America/New_York",
+   "day": "2026-03-08",
+   "hours": 23.0,
+   "transition": {
+    "forward": true,
+    "minutes": 60,
+    "before": "01:59",
+    "after": "03:00"
+   }
+  },
+  {
+   "zone": "America/New_York",
+   "day": "2026-11-01",
+   "hours": 25.0,
+   "transition": {
+    "forward": false,
+    "minutes": 60,
+    "before": "01:59",
+    "after": "01:00"
+   }
+  },
+  {
+   "zone": "Europe/London",
+   "day": "2026-03-29",
+   "hours": 23.0,
+   "transition": {
+    "forward": true,
+    "minutes": 60,
+    "before": "00:59",
+    "after": "02:00"
+   }
+  },
+  {
+   "zone": "Europe/London",
+   "day": "2026-10-25",
+   "hours": 25.0,
+   "transition": {
+    "forward": false,
+    "minutes": 60,
+    "before": "01:59",
+    "after": "01:00"
+   }
+  },
+  {
+   "zone": "Africa/Cairo",
+   "day": "2026-07-15",
+   "hours": 24.0,
+   "transition": null
+  },
+  {
+   "zone": "Asia/Tokyo",
+   "day": "2026-07-15",
+   "hours": 24.0,
+   "transition": null
+  }
+ ],
+ "meetings": [
+  {
+   "when": "2026-07-15 10:00",
+   "zone": "Africa/Cairo",
+   "utc": "2026-07-15T07:00:00+00:00",
+   "assumption": null,
+   "zones": [
+    {
+     "zone": "Africa/Cairo",
+     "local": "2026-07-15 10:00",
+     "offset": "+03:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Europe/London",
+     "local": "2026-07-15 08:00",
+     "offset": "+01:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "America/New_York",
+     "local": "2026-07-15 03:00",
+     "offset": "-04:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Asia/Tokyo",
+     "local": "2026-07-15 16:00",
+     "offset": "+09:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    }
+   ]
+  },
+  {
+   "when": "2026-12-16 23:00",
+   "zone": "Africa/Cairo",
+   "utc": "2026-12-16T21:00:00+00:00",
+   "assumption": null,
+   "zones": [
+    {
+     "zone": "Africa/Cairo",
+     "local": "2026-12-16 23:00",
+     "offset": "+02:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Asia/Tokyo",
+     "local": "2026-12-17 06:00",
+     "offset": "+09:00",
+     "day_delta": 1,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "America/Los_Angeles",
+     "local": "2026-12-16 13:00",
+     "offset": "-08:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    }
+   ]
+  },
+  {
+   "when": "2026-03-08 12:00",
+   "zone": "America/New_York",
+   "utc": "2026-03-08T16:00:00+00:00",
+   "assumption": null,
+   "zones": [
+    {
+     "zone": "America/New_York",
+     "local": "2026-03-08 12:00",
+     "offset": "-04:00",
+     "day_delta": 0,
+     "day_hours": 23.0,
+     "transition": true
+    },
+    {
+     "zone": "Africa/Cairo",
+     "local": "2026-03-08 18:00",
+     "offset": "+02:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Europe/London",
+     "local": "2026-03-08 16:00",
+     "offset": "+00:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    }
+   ]
+  },
+  {
+   "when": "2026-11-01 12:00",
+   "zone": "America/New_York",
+   "utc": "2026-11-01T17:00:00+00:00",
+   "assumption": null,
+   "zones": [
+    {
+     "zone": "America/New_York",
+     "local": "2026-11-01 12:00",
+     "offset": "-05:00",
+     "day_delta": 0,
+     "day_hours": 25.0,
+     "transition": false
+    },
+    {
+     "zone": "Africa/Cairo",
+     "local": "2026-11-01 19:00",
+     "offset": "+02:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Asia/Kolkata",
+     "local": "2026-11-01 22:30",
+     "offset": "+05:30",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    }
+   ]
+  },
+  {
+   "when": "2026-01-15 09:00",
+   "zone": "Europe/London",
+   "utc": "2026-01-15T09:00:00+00:00",
+   "assumption": null,
+   "zones": [
+    {
+     "zone": "Europe/London",
+     "local": "2026-01-15 09:00",
+     "offset": "+00:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Asia/Kolkata",
+     "local": "2026-01-15 14:30",
+     "offset": "+05:30",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    },
+    {
+     "zone": "Asia/Tokyo",
+     "local": "2026-01-15 18:00",
+     "offset": "+09:00",
+     "day_delta": 0,
+     "day_hours": 24.0,
+     "transition": null
+    }
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "zone": "America/New_York",
+   "when": "2026-03-08 02:30",
+   "kind": "gap",
+   "utc": null
+  },
+  {
+   "zone": "America/New_York",
+   "when": "2026-11-01 01:30",
+   "kind": "ambiguous",
+   "utc": "2026-11-01T05:30:00+00:00"
+  },
+  {
+   "zone": "Africa/Cairo",
+   "when": "2026-04-24 00:30",
+   "kind": "gap",
+   "utc": null
+  },
+  {
+   "zone": "Africa/Cairo",
+   "when": "2026-07-15 10:00",
+   "kind": "normal",
+   "utc": "2026-07-15T07:00:00+00:00"
+  }
+ ],
+ "finders": [
+  {
+   "start": "2026-07-15",
+   "windows": [
+    "Africa/Cairo=9-17",
+    "Europe/London=9-17",
+    "America/New_York=9-12"
+   ],
+   "duration": 60,
+   "limit": 2,
+   "slots": [
+    "2026-07-15T13:00:00+00:00",
+    "2026-07-16T13:00:00+00:00"
+   ]
+  },
+  {
+   "start": "2026-03-02",
+   "windows": [
+    "America/New_York=9-17",
+    "Africa/Cairo=15-18"
+   ],
+   "duration": 60,
+   "limit": 1,
+   "slots": [
+    "2026-03-02T14:00:00+00:00"
+   ]
+  },
+  {
+   "start": "2026-03-09",
+   "windows": [
+    "America/New_York=9-17",
+    "Africa/Cairo=15-18"
+   ],
+   "duration": 60,
+   "limit": 1,
+   "slots": [
+    "2026-03-09T13:00:00+00:00"
+   ]
+  },
+  {
+   "start": "2026-07-15",
+   "windows": [
+    "Africa/Cairo=9-10",
+    "America/New_York=9-10"
+   ],
+   "duration": 60,
+   "limit": 1,
+   "slots": []
+  },
+  {
+   "start": "2026-07-15",
+   "windows": [
+    "Asia/Tokyo=0-3"
+   ],
+   "duration": 60,
+   "limit": 1,
+   "slots": [
+    "2026-07-14T15:00:00+00:00"
+   ]
+  },
+  {
+   "start": "2026-07-15",
+   "windows": [
+    "Africa/Cairo=20-24"
+   ],
+   "duration": 60,
+   "limit": 1,
+   "slots": [
+    "2026-07-15T17:00:00+00:00"
+   ]
+  }
+ ]
+}
